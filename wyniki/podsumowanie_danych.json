@@ -1,0 +1,13 @@
+{
+  "plik": "Car_sale_ads.csv",
+  "rozmiar_mb": 158.0,
+  "wiersze_po_usunieciu_duplikatow": 208304,
+  "kolumny": 26,
+  "duplikaty_usuniete": 0,
+  "rok_referencyjny": 2021,
+  "waluty": {
+    "PLN": 208034,
+    "EUR": 270
+  },
+  "braki_lacznie": 620643
+}

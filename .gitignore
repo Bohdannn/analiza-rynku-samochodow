@@ -1,0 +1,10 @@
+# dane i duże pliki (odtwarzane przez notebook)
+Car_sale_ads.csv
+*.db
+*.joblib
+# środowisko
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store

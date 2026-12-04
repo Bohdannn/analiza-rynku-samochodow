@@ -1,0 +1,2 @@
+﻿liczba_wierszy_uczacych,liczba_wierszy_testowych,MAE_PLN,RMSE_PLN,R2,MAE_benchmark_numeryczny_PLN,R2_benchmark_numeryczny,rocznikowy_spadek_mediany_%_rocznie,R2_log_krzywej_rocznikowej
+23562,6000,11545.250233041732,21704.475404310982,0.850107260199978,13865.00145348661,0.8068453786420926,15.092422626673873,0.9852789559001103

@@ -1,0 +1,291 @@
+﻿cecha,waznosc
+numeric__Power_HP,0.3315476758019119
+numeric__Production_year,0.2638514081183081
+numeric__Vehicle_age,0.2207100310852047
+categorical__Drive_Front wheels,0.029336443594956654
+numeric__Mileage_km,0.028613979936871033
+numeric__Displacement_cm3,0.025645203613197966
+numeric__Km_per_year,0.011671778622238595
+categorical__Transmission_Automatic,0.01088608444059845
+categorical__Fuel_type_Gasoline,0.010444714546275108
+numeric__CO2_emissions,0.005772301591653431
+categorical__Transmission_Manual,0.005164407285238542
+categorical__Fuel_type_Diesel,0.003873325736888146
+categorical__Vehicle_brand_Mercedes-Benz,0.00375826468652162
+categorical__Drive_4x4 (permanent),0.0032902606926130174
+categorical__Type_SUV,0.0032027767840857512
+categorical__Vehicle_brand_Porsche,0.002384229418170474
+numeric__Doors_number,0.0023526396451625576
+categorical__Vehicle_model_infrequent_sklearn,0.0020331634509151274
+categorical__Vehicle_generation_II (2012-),0.0017780360393665736
+categorical__Vehicle_generation_infrequent_sklearn,0.0015376264929954661
+categorical__Colour_black,0.001434866497192903
+categorical__Condition_Used,0.0013868130595385616
+categorical__Type_convertible,0.0013461929322916737
+categorical__Vehicle_brand_Audi,0.001254763151812025
+categorical__Vehicle_brand_Land Rover,0.0012373392282188202
+categorical__Drive_Rear wheels,0.0012324385063717121
+categorical__Vehicle_model_Klasa S,0.001215563312161011
+categorical__Colour_white,0.0011824648905730294
+categorical__Type_sedan,0.0011661884770790719
+categorical__Vehicle_brand_BMW,0.0011377678022859578
+categorical__Type_minivan,0.001104102485143242
+categorical__Condition_New,0.0011014595996984157
+categorical__Drive_4x4 (attached automatically),0.0010203659045898076
+categorical__Colour_gray,0.000723379524098018
+categorical__Type_coupe,0.0007038759018910189
+categorical__Vehicle_generation_C8 (2018-),0.0006761324407725791
+categorical__Vehicle_brand_Ford,0.0006254215078207284
+categorical__Vehicle_brand_Volvo,0.0005921501498794385
+categorical__Vehicle_brand_Volkswagen,0.0005766701127531188
+categorical__Type_compact,0.0005167614338823929
+categorical__Fuel_type_Hybrid,0.000504860821014852
+categorical__Type_station_wagon,0.00048275550613789507
+categorical__Vehicle_brand_Jaguar,0.0004042653508035765
+categorical__Vehicle_model_A6,0.0003942533585597105
+categorical__Colour_blue,0.0003896763782618918
+categorical__Vehicle_brand_Toyota,0.00035918291945162404
+categorical__Vehicle_brand_Kia,0.0003573561276587805
+categorical__Vehicle_brand_infrequent_sklearn,0.0003433010617613214
+categorical__Colour_red,0.0003426239955353679
+categorical__Vehicle_generation_II (2014-),0.0003306026243808528
+categorical__Vehicle_model_X5,0.00032251368909660337
+categorical__Fuel_type_Electric,0.00031737814222507877
+categorical__Vehicle_brand_Škoda,0.0002760738329975365
+categorical__Vehicle_brand_Chevrolet,0.00025485943505059426
+categorical__Colour_silver,0.000251855778427355
+categorical__Vehicle_model_Arteon,0.00021700656426593953
+categorical__Vehicle_brand_Dodge,0.0001977562437050028
+categorical__Vehicle_brand_Opel,0.00018789487241351163
+categorical__Vehicle_generation_II (2015-),0.0001856754577223657
+categorical__Type_city_cars,0.00017604525711257586
+categorical__Vehicle_model_Kuga,0.0001731175122744145
+categorical__Vehicle_model_Seria 5,0.00016602271787909603
+categorical__Vehicle_model_Seria 7,0.000150081599620259
+categorical__Vehicle_generation_W213 (2016-),0.00014095910902105622
+categorical__Vehicle_brand_Cupra,0.0001332880553098089
+categorical__Vehicle_generation_G30/G31 (2017-),0.00012875937772449122
+categorical__Vehicle_brand_Citroën,0.00012765191510370153
+categorical__Colour_other,0.00012538513931737707
+categorical__Vehicle_model_A8,0.00011914649883835769
+categorical__Vehicle_brand_Renault,0.00011845210073162508
+categorical__Vehicle_model_Seria 3,0.00011653497049660462
+categorical__Vehicle_model_Klasa C,0.00010993895588038474
+categorical__Vehicle_generation_F30/F31 (2012-),0.0001053100606236155
+categorical__Vehicle_model_XC 90,0.00010382866642265016
+categorical__Vehicle_brand_Peugeot,9.976566915092104e-05
+categorical__Vehicle_generation_C7 (2011-2018),9.932015219537202e-05
+categorical__Vehicle_model_Klasa E,9.73493194250632e-05
+categorical__Vehicle_model_Superb,9.637050478199051e-05
+categorical__Vehicle_brand_Alfa Romeo,9.01887456830118e-05
+categorical__Vehicle_brand_Lexus,8.99480611801678e-05
+categorical__Drive_4x4 (attached manually),8.680967213316862e-05
+categorical__Vehicle_brand_Mazda,8.658626152182594e-05
+categorical__Vehicle_brand_Jeep,8.547339489134224e-05
+categorical__Fuel_type_Gasoline + LPG,8.166555066691925e-05
+categorical__Vehicle_model_Astra,8.134218342689903e-05
+categorical__Vehicle_model_XC 60,7.534288944830601e-05
+categorical__Vehicle_generation_II (2016-),7.232924229147507e-05
+categorical__Vehicle_generation_III (2015-),7.183086254341605e-05
+categorical__Vehicle_generation_W205 (2014-),6.966837477025605e-05
+categorical__Vehicle_model_X3,6.314766308919436e-05
+categorical__Vehicle_model_Q5,5.975863805451058e-05
+categorical__Vehicle_brand_Honda,5.6294151949368744e-05
+categorical__Vehicle_model_Other,5.4425792384755515e-05
+categorical__Vehicle_model_X1,5.323881784611469e-05
+categorical__Vehicle_generation_II (2017-),5.195421473002841e-05
+categorical__Vehicle_model_Octavia,5.179155960445417e-05
+categorical__Vehicle_generation_IV (2015-2020),5.07886090741332e-05
+categorical__Vehicle_brand_Dacia,5.0095119340738335e-05
+categorical__Type_small_cars,4.816863237257654e-05
+categorical__Vehicle_brand_Hyundai,4.778625008477044e-05
+categorical__Vehicle_generation_F48 (2015-),4.71873665373994e-05
+categorical__Vehicle_generation_IV (2020-),4.307547951761869e-05
+categorical__Vehicle_brand_Nissan,4.117093042675149e-05
+categorical__Vehicle_brand_Mitsubishi,4.0014460737296365e-05
+categorical__Vehicle_generation_Seria E21 (2019-),3.9934001678323266e-05
+categorical__Vehicle_model_Caddy,3.9624208724122444e-05
+categorical__Colour_green,3.743674610983427e-05
+categorical__Vehicle_generation_IV (2012-2018),3.67443614810201e-05
+categorical__Vehicle_generation_III (2013-),3.656021243730603e-05
+categorical__Vehicle_generation_FY (2017-),3.632699913820984e-05
+categorical__Vehicle_generation_III (2018-),3.616158533480294e-05
+categorical__Vehicle_generation_II (2010-),3.5841029696734734e-05
+categorical__Colour_brown,3.5811880488425686e-05
+categorical__Vehicle_model_Tiguan,3.414582410438177e-05
+categorical__Vehicle_model_A4,3.346830604127916e-05
+categorical__Vehicle_model_3008,3.233038791305731e-05
+categorical__Vehicle_model_Tucson,3.1697514247029e-05
+categorical__Vehicle_generation_G20 (2019-),3.1526289721010586e-05
+categorical__Vehicle_generation_II (2013-),3.076549055504398e-05
+categorical__Vehicle_generation_B9 (2015-),2.7450907862585655e-05
+categorical__Vehicle_model_508,2.687908421288926e-05
+categorical__Vehicle_generation_B8 (2014-),2.6468222432070583e-05
+categorical__Vehicle_model_RAV4,2.644848374325679e-05
+categorical__Vehicle_model_Passat,2.6439198480799845e-05
+categorical__Vehicle_generation_Mk5 (2014-),2.619121619810176e-05
+categorical__Vehicle_model_A3,2.608770121269278e-05
+categorical__Vehicle_model_Corolla,2.5763696760503952e-05
+categorical__Vehicle_model_Mondeo,2.4401860035581728e-05
+categorical__Vehicle_brand_MINI,2.406939248557709e-05
+categorical__Vehicle_model_CR-V,2.392769744666434e-05
+categorical__Vehicle_model_Seria 4,2.371609293091484e-05
+categorical__Colour_beige,2.3146407068532533e-05
+categorical__Vehicle_generation_F10/F11 (2009-2017),2.2933713838045253e-05
+categorical__Vehicle_model_Duster,2.2517295256132648e-05
+categorical__Vehicle_model_Klasa A,2.0897561140843508e-05
+categorical__Vehicle_brand_Seat,2.0780906611247502e-05
+categorical__Vehicle_generation_B8 (2007-2015),1.87818254673928e-05
+categorical__Vehicle_brand_Suzuki,1.8524191728770373e-05
+categorical__Vehicle_model_Qashqai,1.8476026464473385e-05
+categorical__Vehicle_model_A5,1.8445615795222266e-05
+categorical__Colour_golden,1.8007378886331403e-05
+categorical__Vehicle_generation_J (2009-2015),1.7945317270338397e-05
+categorical__Vehicle_generation_IV (2016-),1.7543022034059972e-05
+categorical__Vehicle_generation_III (2012-),1.72473737622057e-05
+categorical__Vehicle_model_5008,1.705702245262697e-05
+categorical__Vehicle_generation_III (2006-2012),1.6882567917036646e-05
+categorical__Vehicle_model_Auris,1.6856535344685434e-05
+categorical__Vehicle_generation_III (2017-),1.6809533224515853e-05
+categorical__Vehicle_generation_K (2015-),1.6642394809530305e-05
+categorical__Vehicle_model_6,1.6197384608266148e-05
+categorical__Vehicle_brand_Smart,1.5639243841456525e-05
+categorical__Vehicle_brand_Fiat,1.5512781646262005e-05
+categorical__Vehicle_generation_A (2008-2017),1.5199930495338781e-05
+categorical__Vehicle_brand_Chrysler,1.4070159650487794e-05
+categorical__Vehicle_model_Golf,1.3481549541572807e-05
+categorical__Vehicle_model_Focus,1.3047957075096146e-05
+categorical__Vehicle_generation_III (2014-),1.3032421702948245e-05
+categorical__Vehicle_model_CLA,1.1984953093314773e-05
+categorical__Vehicle_model_Seria 1,1.1758982823435468e-05
+categorical__Vehicle_model_Fabia,1.1515188274135962e-05
+categorical__Vehicle_model_Ceed,1.1483856640512583e-05
+categorical__Vehicle_generation_W212 (2009-2016),1.0955303182741903e-05
+categorical__Vehicle_generation_III (2007-),1.064880869681649e-05
+categorical__Vehicle_model_208,1.0084762916428732e-05
+categorical__Vehicle_model_Klasa B,1.0040784074528474e-05
+categorical__Vehicle_model_Insignia,9.960988611455994e-06
+categorical__Vehicle_model_Megane,9.347193024725698e-06
+categorical__Vehicle_generation_8T (2007-2016),9.17847461385735e-06
+categorical__Vehicle_model_Avensis,9.099809368153375e-06
+categorical__Vehicle_brand_Subaru,9.023124401255068e-06
+categorical__Vehicle_generation_8V (2012-),8.474722607831247e-06
+categorical__Vehicle_model_3,7.970228386261056e-06
+categorical__Vehicle_generation_T9 (2014-),7.965708826500929e-06
+categorical__Vehicle_generation_II (2008-2018),7.909624437776335e-06
+categorical__Vehicle_model_I30,7.852264623939113e-06
+categorical__Vehicle_model_308,7.759898627426375e-06
+categorical__Vehicle_brand_SsangYong,7.679740445571787e-06
+categorical__Vehicle_model_C3,7.6236737588779906e-06
+categorical__Vehicle_model_Accord,7.536156911154568e-06
+categorical__Vehicle_model_Mokka,7.330951824466168e-06
+categorical__Vehicle_model_V60,7.138069735210929e-06
+categorical__Vehicle_model_Clio,6.753183392083056e-06
+categorical__Vehicle_model_500,6.358176744780543e-06
+categorical__Vehicle_generation_I (2007-2013),6.137465238873174e-06
+categorical__Vehicle_generation_F25 (2010-),6.027282386732858e-06
+categorical__Vehicle_model_S-Max,5.9983699335419445e-06
+categorical__Vehicle_generation_W204 (2007-2014),5.980153582829078e-06
+categorical__Vehicle_model_Juke,5.930995905625038e-06
+categorical__Vehicle_generation_B (2017-),5.7681096449629474e-06
+categorical__Vehicle_model_Touran,5.684433653816852e-06
+categorical__Vehicle_model_Leon,5.461327294324367e-06
+categorical__Vehicle_model_Civic,5.3353291892207794e-06
+categorical__Colour_burgundy,5.266006031725055e-06
+categorical__Vehicle_model_Outlander,5.2503538365645496e-06
+categorical__Vehicle_model_Seria 2,5.032121360775485e-06
+categorical__Vehicle_model_Kadjar,4.972534546720299e-06
+categorical__Vehicle_generation_E90/E91/E92/E93 (2005-2012),4.934543559799446e-06
+categorical__Vehicle_generation_VII (2012-2020),4.926914670824438e-06
+categorical__Vehicle_generation_Mk3 (2010-),4.7658367038954655e-06
+categorical__Vehicle_model_Polo,4.731704353414399e-06
+categorical__Vehicle_model_Yaris,4.607993697117795e-06
+categorical__Vehicle_generation_III (2011-),4.229549507365915e-06
+categorical__Colour_yellow,4.099506229435007e-06
+categorical__Vehicle_model_Fiesta,4.069217113233049e-06
+categorical__Vehicle_generation_III (2009-),3.9482655733874756e-06
+categorical__Vehicle_brand_Infiniti,3.940884008739955e-06
+categorical__Vehicle_model_Sportage,3.7974998242973868e-06
+categorical__Vehicle_generation_I (2010-2019),3.722464787188303e-06
+categorical__Vehicle_generation_III (2010-2015),3.601425009728982e-06
+categorical__Vehicle_model_Galaxy,3.5743440524734376e-06
+categorical__Vehicle_generation_8P (2003-2012),3.3302889883775755e-06
+categorical__Vehicle_model_C4,3.22692313182993e-06
+categorical__Vehicle_generation_C6 (2004-2011),3.0857294174877176e-06
+categorical__Vehicle_generation_VIII (2006-2011),3.0699768233416826e-06
+categorical__Vehicle_generation_II (2003-2009),3.0266032026862965e-06
+categorical__Vehicle_generation_Mk2 (2004-2011),2.5821453767833925e-06
+categorical__Vehicle_generation_B7 (2010-2014),2.4909952905391996e-06
+categorical__Vehicle_generation_H (2004-2014),2.4637249448599693e-06
+categorical__Vehicle_generation_V (2009-2014),2.4398447042308083e-06
+categorical__Vehicle_generation_B7 (2004-2007),2.267795396515973e-06
+categorical__Vehicle_generation_I (2006-2015),2.214195908655773e-06
+categorical__Vehicle_model_Corsa,2.156436294545277e-06
+categorical__Vehicle_generation_Mk7 (2008-),2.155364193554221e-06
+categorical__Vehicle_generation_Mk4 (2007-2014),2.1394890104760234e-06
+categorical__Vehicle_model_Panda,2.131986976974986e-06
+categorical__Vehicle_model_C5,2.0441695323541337e-06
+categorical__Vehicle_generation_E46 (1998-2007),2.040166613806061e-06
+categorical__Vehicle_generation_IV (2013-),2.0096415057102916e-06
+categorical__Vehicle_generation_III (2008-),1.995035927008821e-06
+categorical__Vehicle_generation_III (2008-2016),1.9569880153716335e-06
+categorical__Vehicle_model_Tipo,1.950301916835924e-06
+categorical__Vehicle_generation_W211 (2002-2009),1.930723115487136e-06
+categorical__Vehicle_model_Laguna,1.865185271282467e-06
+categorical__Vehicle_generation_I (2006-2013),1.8219598168429153e-06
+categorical__Vehicle_generation_I (2007-2016),1.7978474618371602e-06
+categorical__Vehicle_model_ix35,1.7187784681022125e-06
+categorical__Vehicle_generation_I (2008-2012),1.7079494420790953e-06
+categorical__Vehicle_model_V40,1.6572819843679658e-06
+categorical__Vehicle_model_207,1.643527694960078e-06
+categorical__Vehicle_generation_I (2002-2010),1.5763717873637747e-06
+categorical__Vehicle_generation_II (2004-2013),1.5471652231698025e-06
+categorical__Vehicle_generation_E60/E61 (2003-2010),1.5267945175674636e-06
+categorical__Vehicle_generation_V (2003-2009),1.4304720737823043e-06
+categorical__Vehicle_model_Golf Plus,1.3774620664391637e-06
+categorical__Vehicle_generation_E81/E82/E87/E88 (2004-2013),1.3761930968914929e-06
+categorical__Vehicle_generation_I (2004-2010),1.1680294703236452e-06
+categorical__Vehicle_generation_D (2006-2014),1.1108785035999493e-06
+categorical__Vehicle_model_Jazz,1.0977953372836339e-06
+categorical__Vehicle_generation_VI (2008-2013),9.93943763713586e-07
+categorical__Vehicle_generation_I (2006-2012),9.809029085684709e-07
+categorical__Vehicle_model_Zafira,9.072019565908041e-07
+categorical__Vehicle_model_Scenic,8.944075564576782e-07
+categorical__Vehicle_model_Berlingo,8.623877872123935e-07
+categorical__Vehicle_generation_II (2005-2011),8.127545209384306e-07
+categorical__Vehicle_generation_II (2005-2012),8.07300732640872e-07
+categorical__Vehicle_generation_B6 (2000-2004),7.774280940265955e-07
+categorical__Vehicle_generation_W203 (2000-2007),7.430997131521836e-07
+categorical__Vehicle_generation_II (2007-),6.791400845138747e-07
+categorical__Vehicle_model_V70,6.638936003416311e-07
+categorical__Vehicle_model_Micra,6.592728605279694e-07
+categorical__Vehicle_model_C4 Grand Picasso,6.591558216670634e-07
+categorical__Vehicle_generation_IV (2001-2009),6.323967181573034e-07
+categorical__Vehicle_generation_II (2007-2013),6.264373908037996e-07
+categorical__Vehicle_brand_Saab,6.240610922148609e-07
+categorical__Vehicle_generation_III (2005-2012),6.162312573164897e-07
+categorical__Vehicle_generation_B6 (2005-2010),5.759129248552236e-07
+categorical__Vehicle_model_Meriva,5.041910665386042e-07
+categorical__Vehicle_model_up!,4.846022717903416e-07
+categorical__Vehicle_model_Swift,4.761536367717431e-07
+categorical__Vehicle_model_Ibiza,4.6800464642552773e-07
+categorical__Vehicle_model_i20,4.086921778858743e-07
+categorical__Vehicle_generation_I (2003-2010),3.824377253711527e-07
+categorical__Vehicle_brand_Cadillac,3.791844976295157e-07
+categorical__Vehicle_generation_III (2009-2013),3.2240623253509303e-07
+categorical__Vehicle_generation_T7 (2008-2013),3.107935336070472e-07
+categorical__Vehicle_model_Vectra,2.9507400952692537e-07
+categorical__Vehicle_generation_C (2002-2008),2.487604657646727e-07
+categorical__Vehicle_model_C4 Picasso,2.3724027646543e-07
+categorical__Vehicle_generation_IV (2008-2017),2.163710879502967e-07
+categorical__Colour_violet,1.9764764899325073e-07
+categorical__Vehicle_generation_B (2005-2014),1.8470397449842264e-07
+categorical__Vehicle_model_V50,1.5783940566340986e-07
+categorical__Vehicle_generation_II (2002-2008),1.5716620755514765e-07
+categorical__Vehicle_brand_Lancia,1.484153610970128e-07
+categorical__Vehicle_model_C-MAX,1.3822603139901103e-07
+categorical__Vehicle_brand_Daihatsu,8.810071037967598e-08
+categorical__Vehicle_generation_I (2007-2012),4.752554111291216e-08
+categorical__Vehicle_brand_Aixam,3.3784462596158734e-09
+categorical__Fuel_type_infrequent_sklearn,0.0
+categorical__First_owner_Yes,0.0

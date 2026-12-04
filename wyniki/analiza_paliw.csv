@@ -1,0 +1,9 @@
+﻿Fuel_type,liczba_ogloszen,mediana_ceny
+Gasoline,99206,36900.0
+Diesel,92306,34440.0
+Gasoline + LPG,9026,18900.0
+Hybrid,5880,101618.0
+Electric,1542,149700.0
+Gasoline + CNG,70,19289.0
+Ethanol,2,33333.0
+Hydrogen,2,259000.0

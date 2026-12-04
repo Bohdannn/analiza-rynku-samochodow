@@ -1,0 +1,62 @@
+{
+  "zrodlo": "Car_sale_ads.csv",
+  "zakres_ofert": {
+    "data_od": "2021-03-26",
+    "data_do": "2021-05-05",
+    "lata_publikacji": [
+      2021
+    ]
+  },
+  "liczba_wierszy_po_usunieciu_duplikatow": 208304,
+  "duplikaty_usuniete": 0,
+  "waluty": {
+    "PLN": 208034,
+    "EUR": 270
+  },
+  "zakres_analizy": {
+    "waluta": "PLN",
+    "warunek": "ogłoszenia używanych aut, roczniki 2011–2021, cena > 0",
+    "liczba_ofert": 100896,
+    "mediana_ceny_PLN": 50000.0,
+    "mediana_przebiegu_km": 110000.0,
+    "roczniki": {
+      "2011": 11151,
+      "2012": 10318,
+      "2013": 9192,
+      "2014": 9413,
+      "2015": 10195,
+      "2016": 12030,
+      "2017": 13831,
+      "2018": 10077,
+      "2019": 8287,
+      "2020": 5626,
+      "2021": 776
+    },
+    "najczestsza_marka": "BMW",
+    "najczestsze_paliwo": "Diesel",
+    "najwiekszy_rozpoznany_wolumen_wojewodztwo": "Mazowieckie",
+    "odsetek_bez_rozpoznanego_wojewodztwa": 15.35244211861719,
+    "centralny_zakres_cen_PLN": [
+      12900.0,
+      384900.0
+    ]
+  },
+  "model": {
+    "liczba_wierszy_uczacych": 23562,
+    "liczba_wierszy_testowych": 6000,
+    "MAE_PLN": 11545.250233041732,
+    "RMSE_PLN": 21704.475404310982,
+    "R2": 0.850107260199978,
+    "MAE_benchmark_numeryczny_PLN": 13865.00145348661,
+    "R2_benchmark_numeryczny": 0.8068453786420926,
+    "rocznikowy_spadek_mediany_%_rocznie": 15.092422626673873,
+    "R2_log_krzywej_rocznikowej": 0.9852789559001103
+  },
+  "anomalie": {
+    "liczba_flagowanych": 218,
+    "prog_log_relacji_okazji": -0.7139804044154195,
+    "prog_log_relacji_ceny_wysokiej": 0.47000362924573563,
+    "zasada": "dolne/górne 2% reszt benchmarku numerycznego z ograniczeniem odpowiednio <=70% i >=160% benchmarku"
+  },
+  "ograniczenie_historyczne": "Wszystkie ogłoszenia opublikowano w 2021 r. Zbiór nie zawiera historycznych cen transakcyjnych ani ofert z lat 2011–2020. Roczniki 2011–2021 są analizowane przekrojowo jako wiek samochodu w ofertach z 2021 r."
+}
